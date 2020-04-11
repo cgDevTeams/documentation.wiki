@@ -35,7 +35,7 @@ https://discord.gg/Re7x8Gh
 出入りは自由です。  
 ネタを実装してみたいけど、やりかたに困ったりしたときは相談OKです。  
 
-https://github.com/orgs/cgDevTeams/teams
+https://github.com/orgs/cgDevTeams/teams  
 GithubのTeamsでも出来ないかと運用テスト中。
 
 ## チケットの消化方法
